@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Spiers Irrigation provides irrigation system startups, repairs, sprinkler installations and fall winterization in Georgetown and Halton Hills, Ontario. Call 905-301-2552 for a quote.">
+  <meta name="theme-color" content="#173f2b">
+  <title>Spiers Irrigation | Georgetown & Halton Hills</title>
+  <style>
+    :root{--forest:#173f2b;--green:#2f7047;--lime:#9bc66b;--ink:#17231b;--muted:#5d6b61;--cream:#f5f7f1;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--forest);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 14px #0002}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:900;letter-spacing:.5px;font-size:1.35rem;text-decoration:none;line-height:1.1}
+    .brand span{display:block;color:var(--lime);font-size:.72rem;letter-spacing:3px;margin-top:5px}
+    nav{display:flex;gap:24px;align-items:center}
+    nav a{text-decoration:none;font-weight:700;font-size:.92rem}
+    nav a:hover{color:var(--lime)}
+    .nav-cta,.btn{display:inline-block;background:var(--lime);color:#132819;text-decoration:none;font-weight:800;padding:12px 19px;border-radius:6px}
+    .hero{background:linear-gradient(105deg,#102f20ee,#173f2bdc),linear-gradient(45deg,#284f31,#9bc66b);color:white;padding:92px 0 88px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+    .eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:800;color:var(--lime)}
+    h1{font-size:clamp(2.5rem,5vw,4.6rem);line-height:1.05;margin:14px 0 20px;letter-spacing:-1.5px}
+    .hero p{font-size:1.16rem;color:#e6eee7;max-width:620px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn-outline{display:inline-block;border:2px solid #dce9df;color:#fff;text-decoration:none;font-weight:800;padding:10px 18px;border-radius:6px}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:14px;padding:28px;backdrop-filter:blur(3px)}
+    .hero-card strong{display:block;font-size:1.25rem;margin-bottom:10px}
+    .hero-card ul{padding-left:20px;margin-bottom:0;color:#e6eee7}
+    section{padding:76px 0}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 42px}
+    .section-head h2{font-size:clamp(2rem,3vw,2.8rem);line-height:1.15;margin:8px 0 12px;color:var(--forest)}
+    .section-head p{color:var(--muted);margin:0}
+    .services{background:var(--cream)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:#fff;border:1px solid #e3e9df;border-radius:12px;padding:26px;box-shadow:0 8px 24px #1b3c2410}
+    .icon{width:46px;height:46px;border-radius:10px;background:#e7f0df;display:grid;place-items:center;color:var(--green);font-size:1.45rem;margin-bottom:16px}
+    .card h3{margin:0 0 8px;color:var(--forest);font-size:1.2rem}
+    .card p{margin:0;color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about-panel{background:var(--forest);color:#fff;border-radius:14px;padding:34px}
+    .about-panel h3{font-size:1.7rem;line-height:1.2;margin:0 0 14px}
+    .about-panel p{color:#e0e9e2}
+    .checklist{list-style:none;padding:0;margin:22px 0 0}
+    .checklist li{margin:10px 0}
+    .checklist li:before{content:"✓";color:var(--lime);font-weight:900;margin-right:10px}
+    .about-copy h2{font-size:2.3rem;color:var(--forest);line-height:1.15}
+    .about-copy p{color:var(--muted)}
+    .service-area{background:#edf3e8;text-align:center}
+    .area-pill{display:inline-block;margin:6px;padding:9px 15px;border:1px solid #c8d9bf;border-radius:30px;color:var(--forest);font-weight:700;background:#fff}
+    .contact{background:var(--forest);color:#fff}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .contact h2{font-size:2.6rem;line-height:1.1;margin:8px 0 15px}
+    .contact p{color:#e0e9e2}
+    .contact-box{background:#fff;color:var(--ink);padding:28px;border-radius:12px}
+    .contact-box h3{color:var(--forest);margin-top:0}
+    .contact-line{margin:14px 0}
+    .contact-line small{display:block;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px}
+    .contact-line a{font-size:1.25rem;font-weight:800;color:var(--forest);text-decoration:none}
+    footer{background:#102d1e;color:#d8e4da;padding:24px 0;font-size:.9rem}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){
+      .nav{padding:14px 0;align-items:flex-start}.nav-cta{display:none}nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}nav a{font-size:.8rem}
+      .hero{padding:68px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:28px}
+      .cards{grid-template-columns:1fr}.hero-card{max-width:520px}
+      section{padding:58px 0}.about-copy h2,.contact h2{font-size:2rem}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">SPIERS IRRIGATION<span>LOCAL IRRIGATION SERVICE</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#about">About</a><a href="#area">Service Area</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="tel:19053012552">Call 905-301-2552</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Georgetown · Halton Hills · Ontario</div>
+        <h1>Keep your lawn looking its best.</h1>
+        <p>Reliable irrigation system service, repairs and installations to help keep your property watered and your sprinkler system working properly.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:19053012552">Call for a Quote</a>
+          <a class="btn-outline" href="#services">Explore Services</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <strong>Irrigation service you can count on</strong>
+        <ul>
+          <li>Spring system startups</li>
+          <li>Repairs and sprinkler head replacement</li>
+          <li>System upgrades and installations</li>
+          <li>Fall winterization and blowouts</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">What we do</div>
+        <h2>Irrigation services</h2>
+        <p>From seasonal maintenance to troubleshooting and system improvements, Spiers Irrigation can help with your residential or commercial irrigation needs.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">☀</div><h3>Spring Startups</h3><p>Get your irrigation system ready for the season with a spring turn-on and system check.</p></article>
+        <article class="card"><div class="icon">🔧</div><h3>Irrigation Repairs</h3><p>Troubleshooting, sprinkler head replacement, valve repairs and help resolving system issues.</p></article>
+        <article class="card"><div class="icon">💧</div><h3>System Upgrades</h3><p>Sprinkler head additions, controller replacements, valves, piping and irrigation improvements.</p></article>
+        <article class="card"><div class="icon">❄</div><h3>Fall Winterization</h3><p>Seasonal irrigation blowouts to help prepare your system for Ontario's winter weather.</p></article>
+        <article class="card"><div class="icon">🏡</div><h3>Residential Service</h3><p>Practical irrigation service to help homeowners maintain healthy lawns and landscapes.</p></article>
+        <article class="card"><div class="icon">🏢</div><h3>Commercial Service</h3><p>Irrigation turn-ons, maintenance and repairs for commercial properties.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <div class="eyebrow">Spiers Irrigation</div>
+        <h2>Local service. Straightforward solutions.</h2>
+        <p>Spiers Irrigation helps homeowners and property managers keep irrigation systems operating through every season. Whether you need a seasonal startup, a repair or an upgrade, get in touch to discuss the job.</p>
+        <p>Serving Georgetown and the surrounding Halton Hills area.</p>
+      </div>
+      <div class="about-panel">
+        <h3>Make irrigation maintenance one less thing to worry about.</h3>
+        <p>Have a system that isn't working properly, or planning an improvement? Reach out and tell us what you need.</p>
+        <ul class="checklist">
+          <li>Seasonal maintenance</li>
+          <li>Repair and replacement work</li>
+          <li>Residential and commercial properties</li>
+          <li>Quotes for new work and upgrades</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-area" id="area">
+    <div class="wrap">
+      <div class="eyebrow">Proudly serving the local area</div>
+      <div class="section-head">
+        <h2>Local irrigation service in Halton Hills</h2>
+        <p>Based around Georgetown, Ontario. Contact us to confirm service availability for your property.</p>
+      </div>
+      <span class="area-pill">Georgetown</span><span class="area-pill">Acton</span><span class="area-pill">Halton Hills</span><span class="area-pill">Surrounding communities</span>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="eyebrow">Get in touch</div>
+        <h2>Need irrigation service?</h2>
+        <p>Call or text Spiers Irrigation to discuss your project or request a quote.</p>
+        <a class="btn" href="tel:19053012552">Call 905-301-2552</a>
+      </div>
+      <div class="contact-box">
+        <h3>Contact Spiers Irrigation</h3>
+        <div class="contact-line"><small>Phone</small><a href="tel:19053012552">905-301-2552</a></div>
+        <div class="contact-line"><small>Service area</small><strong>Georgetown &amp; Halton Hills, Ontario</strong></div>
+        <div class="contact-line"><small>Request a quote</small><a href="sms:19053012552?&body=Hi%20Spiers%20Irrigation%2C%20I%27d%20like%20to%20request%20a%20quote.">Send a text message</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="year">2026</span> Spiers Irrigation</span><span>Georgetown &amp; Halton Hills, Ontario · 905-301-2552</span></div></footer>
+</body>
+</html>
